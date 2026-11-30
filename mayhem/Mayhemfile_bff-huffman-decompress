@@ -1,0 +1,6 @@
+project: savantenvs/firmware-mod-kit
+target: bff-huffman-decompress
+
+cmds:
+  - cmd: /mayhem/src/bff/bff_huffman_decompress @@ fmk-out/unpacked
+    timeout: 10

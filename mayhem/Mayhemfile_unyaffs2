@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: unyaffs2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/unyaffs2/testsuite
+
+cmds:
+  - cmd: /mayhem/src/yaffs2utils/unyaffs2 @@ fmk-out
+    timeout: 10

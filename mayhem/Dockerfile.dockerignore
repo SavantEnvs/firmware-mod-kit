@@ -1,0 +1,5 @@
+# Build products the CI checkout never has; keep a local tree from leaking them into the image.
+mayhem/.shim
+**/*.o
+**/*.a
+ctrf-report.json

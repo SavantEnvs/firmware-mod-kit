@@ -1,0 +1,11 @@
+project: savantenvs/firmware-mod-kit
+target: webdecomp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/webdecomp/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/webdecomp-x @@
+    timeout: 10
+    env:
+      MFUZZ_COMPAT_LEVEL: '2'

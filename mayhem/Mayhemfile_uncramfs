@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: uncramfs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uncramfs/testsuite
+
+cmds:
+  - cmd: /mayhem/src/uncramfs/uncramfs fmk-out/root @@
+    timeout: 10

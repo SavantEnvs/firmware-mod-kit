@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: uncramfs-lzma
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uncramfs-lzma/testsuite
+
+cmds:
+  - cmd: /mayhem/src/uncramfs-lzma/uncramfs-lzma fmk-out/root @@
+    timeout: 10

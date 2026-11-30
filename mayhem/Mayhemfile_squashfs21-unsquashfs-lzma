@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: squashfs21-unsquashfs-lzma
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/squashfs21-unsquashfs-lzma/testsuite
+
+cmds:
+  - cmd: /mayhem/src/squashfs-2.1-r2/unsquashfs-lzma -dest fmk-out/root @@
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: cramfsswap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cramfsswap/testsuite
+
+cmds:
+  - cmd: /mayhem/src/cramfsswap/cramfsswap @@ fmk-out/swapped.img
+    timeout: 10

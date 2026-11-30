@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: untrx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/untrx/testsuite
+
+cmds:
+  - cmd: /mayhem/src/untrx @@ fmk-out
+    timeout: 10

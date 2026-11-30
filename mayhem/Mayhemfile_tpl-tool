@@ -1,0 +1,11 @@
+project: savantenvs/firmware-mod-kit
+target: tpl-tool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tpl-tool/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/bin/tpl-tool-x @@
+    timeout: 10
+    env:
+      MFUZZ_COMPAT_LEVEL: '2'

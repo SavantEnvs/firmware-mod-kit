@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: nb4-unsquashfs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nb4-unsquashfs/testsuite
+
+cmds:
+  - cmd: /mayhem/src/others/squashfs-2.0-nb4/nb4-unsquashfs/unsquashfs -f -d fmk-out/root @@
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/firmware-mod-kit
+target: squashfs32-unsquashfs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/squashfs32-unsquashfs/testsuite
+
+cmds:
+  - cmd: /mayhem/src/others/squashfs-3.2-r2/unsquashfs -f -d fmk-out/root @@
+    timeout: 10
